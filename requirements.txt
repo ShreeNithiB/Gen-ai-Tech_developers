@@ -1,0 +1,8 @@
+torch>=2.0
+torchvision
+numpy
+pillow
+opencv-python
+tqdm
+scikit-learn
+flask
